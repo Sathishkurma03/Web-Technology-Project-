@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 20px;
+}
+
+img{
+    height: 500px;
+}
+
+button{
+    height: 40px;
+    width: 110px;
+    background: black;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+}
